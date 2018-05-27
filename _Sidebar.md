@@ -5,3 +5,4 @@
 ## [맵 설정](https://github.com/coffeinfreecoffeeincafe/Project-D/wiki/%EB%A7%B5-%EC%84%A4%EC%A0%95)
 * [그림](https://github.com/coffeinfreecoffeeincafe/Project-D/wiki/%EB%A7%B5-%EC%84%A4%EC%A0%95(%EA%B7%B8%EB%A6%BC))
 ## [캐릭터 설정](https://github.com/coffeinfreecoffeeincafe/Project-D/wiki/%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%84%A4%EC%A0%95)
+## [최신 회의록](https://github.com/coffeinfreecoffeeincafe/Project-D/wiki/%EC%B5%9C%EC%8B%A0-%ED%9A%8C%EC%9D%98%EB%A1%9D)
