@@ -1,4 +1,3 @@
-## [목차](https://github.com/coffeinfreecoffeeincafe/Project-D/wiki/%EB%AA%A9%EC%B0%A8) 
 ## [개요](https://github.com/coffeinfreecoffeeincafe/Project-D/wiki/%EC%9B%90%EB%8D%94%EB%9E%9C%EB%93%9C-%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C)  
 ## [게임 시스템](https://github.com/coffeinfreecoffeeincafe/Project-D/wiki/%EA%B2%8C%EC%9E%84-%EC%8B%9C%EC%8A%A4%ED%85%9C)
 ## [국가 설정](https://github.com/coffeinfreecoffeeincafe/Project-D/wiki/%EA%B5%AD%EA%B0%80-%EC%84%A4%EC%A0%95)    
